@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*estilos de tailwind para el encabezado de la tabla importante para que el navegador tome
+los estilos de tailwindo simepre es impormate colocar adentro del atributo de apply*/
+/***empiezan diseño de la tabla***/
+.table th {
+    @apply px-6 py-2 bg-gray-50 font-medium text-gray-500 uppercase border leading-4 
+           tracking-widest;
+}
+
+.table tr {
+    @apply border;
+}
+
+.table td {
+    @apply px-6 py-4 whitespace-normal text-center;
+}
+
+.table {
+    @apply table-auto w-full;
+}
+
+/***termina diseño de la tabla ***/
+
+/*empieza diseño del formulario*/
+
+.form-control {
+    @apply block rounded-sm shadow-md bg-gray-300 w-full;
+}
+
+label {
+ @apply mt-6 block;
+}
+
+/*termina diseño del formulario diseño del formulario*/
+
+/*diseño de botoenes */
+
+.btn {
+    @apply border rounded px-3 py-2 text-white font-bold inline-block transition;
+}
+
+.btn-danger {
+    @apply bg-red-500 hover:bg-red-950 border-red-600;
+}
+
+.btn-primary {
+    @apply bg-blue-700 hover:bg-blue-950 border-blue-700;
+}
+
+.btn-success {
+    @apply bg-green-700 hover:bg-green-950 border-green-700;
+}
+
+.btn-dark {
+    @apply bg-black hover:bg-blue-600 border-black;
+}
+/*termina diseño de botones*/
+
+/* diseño de card */
+
+.card {
+    @apply p-6 rounded shadow-sm;
+}
+.card-white {
+    @apply bg-white;
+}
+/* termina el diseño de cards*/
+
+
+/* Diseño componenetes base */
+h1 {
+   @apply  text-4xl mb-3; 
+}
+
+/* termina diseño de componentes base*/
